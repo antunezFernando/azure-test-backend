@@ -1,0 +1,5 @@
+django
+gunicorn
+psycopg[binary]
+django-cors-headers
+whitenoise
